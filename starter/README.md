@@ -16,7 +16,7 @@ Built four recommendation engines for the IBM Watson Studio community platform. 
 | Method | Approach | Best For |
 |---|---|---|
 | Rank-Based | Sort articles by total interaction count | New users (cold start) |
-| Collaborative Filtering | Dot product similarity on binary user-item matrix (5149 x 714), recommend unseen articles from similar users | Users with interaction history |
+| Collaborative Filtering | Cosine similarity on binary user-item matrix (5149 x 714), recommend unseen articles from similar users | Users with interaction history |
 | Content-Based | TF-IDF on titles → TruncatedSVD (50 dims) → KMeans (50 clusters), rank by popularity within cluster | Any user, article-to-article similarity |
 | Matrix Factorization | TruncatedSVD on user-item matrix, cosine similarity on article latent vectors (200 features) | Users with history, latent pattern discovery |
 

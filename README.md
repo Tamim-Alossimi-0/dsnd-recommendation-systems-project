@@ -34,7 +34,7 @@ jupyter notebook starter/Recommendations_with_IBM.ipynb
 The dataset contains 45,993 user-article interactions across 5,149 users and 714 articles on the IBM Watson Studio community platform. Four recommendation strategies are implemented:
 
 - **Rank-Based** — recommends the most popular articles by interaction count (cold start solution)
-- **User-User Collaborative Filtering** — dot product similarity on a binary user-item matrix to find similar users, then recommends their unseen articles
+- **User-User Collaborative Filtering** — cosine similarity on a binary user-item matrix to find similar users, then recommends their unseen articles
 - **Content-Based** — TF-IDF on article titles + Truncated SVD (LSA) dimensionality reduction + KMeans clustering (50 clusters) to group related articles
 - **Matrix Factorization (SVD)** — Truncated SVD decomposition of the user-item matrix, cosine similarity between article latent vectors (200 features) to find similar articles
 
@@ -42,7 +42,7 @@ The dataset contains 45,993 user-article interactions across 5,149 users and 714
 
 - [scikit-learn](https://scikit-learn.org/) — TF-IDF, KMeans, TruncatedSVD, cosine similarity
 - [pandas](https://pandas.pydata.org/) — data loading, user-item matrix construction
-- [NumPy](https://numpy.org/) — dot product similarity, matrix operations
+- [NumPy](https://numpy.org/) — matrix operations
 - [matplotlib](https://matplotlib.org/) — visualizations and elbow plots
 
 ## License
